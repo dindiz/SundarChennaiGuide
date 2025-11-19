@@ -1,0 +1,7 @@
+{
+  "name": "Sundar - Chennai Guide",
+  "description": "A humorous, real-time voice AI tourist guide for Chennai powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
